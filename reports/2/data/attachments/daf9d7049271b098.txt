@@ -1,0 +1,2 @@
+[INFO]: Open the appointment login page
+[INFO]: Navigate to URL /
